@@ -1,4 +1,5 @@
-Thanks for reading! You can drag our site to your bookmarks bar here:
+# Thanks for reading!
+You can drag our site to your bookmarks bar here:
 
 [theCoderSite();](https://jojomoore2007.github.io/thecodersite)
 
